@@ -9,6 +9,7 @@
     "codex": true,
     "deepseek_harness": true,
     "minimax_code": true,
+    "pi": true,
     "windsurf": true
   }
 }
